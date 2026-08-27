@@ -14,10 +14,18 @@
   "contributes": {
     "commands": [
       {
-        "command": "context-copier.helloWorld",
-        "title": "Hello World"
+        "command": "context-copier.copyContext",
+        "title": "Copy Relative Path and Content"
       }
-    ]
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "context-copier.copyContext",
+          "group": "7_modification"
+        }
+      ]
+    }
   },
   "scripts": {
     "vscode:prepublish": "pnpm run compile",
