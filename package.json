@@ -15,14 +15,22 @@
     "commands": [
       {
         "command": "context-copier.copyContext",
-        "title": "Copy Relative Path and Content"
+        "title": "Copy Content Only"
+      },
+      {
+        "command": "context-copier.copyContextWithErrors",
+        "title": "Copy Content with Errors"
       }
     ],
     "menus": {
       "explorer/context": [
         {
           "command": "context-copier.copyContext",
-          "group": "7_modification"
+          "group": "7_modification@1"
+        },
+        {
+          "command": "context-copier.copyContextWithErrors",
+          "group": "7_modification@2"
         }
       ]
     }
@@ -34,7 +42,6 @@
     "pretest": "pnpm run compile && pnpm run lint",
     "lint": "eslint src",
     "test": "vscode-test",
-
     "package": "vsce package"
   },
   "devDependencies": {
